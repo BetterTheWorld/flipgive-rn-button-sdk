@@ -47,14 +47,14 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ddiazFG/flipgive-rn-button-sdk.git"
+    "url": "git+https://github.com/BetterTheWorld/flipgive-rn-button-sdk"
   },
   "author": "flipgive <ddiaz@flipgive.com> (https://github.com/ddiazFG)",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/ddiazFG/flipgive-rn-button-sdk/issues"
+    "url": "https://github.com/BetterTheWorld/flipgive-rn-button-sdk/issues"
   },
-  "homepage": "https://github.com/ddiazFG/flipgive-rn-button-sdk#readme",
+  "homepage": "https://github.com/BetterTheWorld/flipgive-rn-button-sdk#readme",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },
