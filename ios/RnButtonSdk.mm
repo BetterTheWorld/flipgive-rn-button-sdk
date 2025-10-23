@@ -1,21 +1,20 @@
-#import "RnButtonSdk.h"
+#import <React/RCTBridgeModule.h>
+#import <React/RCTEventEmitter.h>
+#import <React/RCTLog.h>
 
-@implementation RnButtonSdk
-- (NSNumber *)multiply:(double)a b:(double)b {
-    NSNumber *result = @(a * b);
+@interface RCT_EXTERN_MODULE(RnButtonSdk, RCTEventEmitter)
 
-    return result;
-}
+RCT_EXTERN_METHOD(initializeSDK:(RCTPromiseResolveBlock)resolve
+                  withRejecter:(RCTPromiseRejectBlock)reject)
 
-- (std::shared_ptr<facebook::react::TurboModule>)getTurboModule:
-    (const facebook::react::ObjCTurboModule::InitParams &)params
-{
-    return std::make_shared<facebook::react::NativeRnButtonSdkSpecJSI>(params);
-}
+RCT_EXTERN_METHOD(startPurchasePath:(NSDictionary *)options
+                  withResolver:(RCTPromiseResolveBlock)resolve
+                  withRejecter:(RCTPromiseRejectBlock)reject)
 
-+ (NSString *)moduleName
-{
-  return @"RnButtonSdk";
-}
+RCT_EXTERN_METHOD(clearAllData)
+
+RCT_EXTERN_METHOD(setIdentifier:(NSString *)identifier)
+
+RCT_EXTERN_METHOD(closePurchasePath)
 
 @end
