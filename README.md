@@ -110,6 +110,8 @@ const promotionData = {
   ]
 };
 
+const baseUrl = "https://my-itent-page.com"
+
 startPurchasePath({
   url: "https://the.button.url",
   token: "my-tracking-token",
@@ -121,12 +123,11 @@ startPurchasePath({
   onPromotionClick: async (promotionId: string) => {
     console.log('Promotion clicked:', promotionId);
     
-    const response = await fetch(`/api/promotions/${promotionId}/intent`);
-    const intent = await response.json();
+    // Async calls here.....
     
     return {
-      url: intent.url,
-      token: intent.token
+      url: `${baseUrl}&promoId=${promotionId}`,
+      token: "my-tracking-token" // static
     };
   }
 });
